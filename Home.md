@@ -1,4 +1,4 @@
-## Concept : Une Assistant Énergétique Personnalisé
+## Concept : Un Assistant Énergétique Personnalisé
 MyEnergyBuddy propose un assistant énergétique virtuel qui aide les particuliers à optimiser leur consommation d'énergie à la maison en analysant en temps réel les usages et en offrant des recommandations concrètes.
 
 ## Fonctionnalités Clés
